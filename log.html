@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login/Register</title>
+  <link rel="stylesheet" href="log.css">
+</head>
+<body>
+
+<div class="container" id="container">
+  
+  <!-- Sign In Form -->
+  <div class="form-container sign-in-container">
+    <form>
+      <h2>Sign In</h2>
+      <input type="text" placeholder="Username">
+      <input type="password" placeholder="Password">
+      <button type="button">Sign In</button>
+      <a href="#">Forget Password?</a>
+    </form>
+  </div>
+
+  <!-- Sign Up Form -->
+  <div class ="form-container sign-up-container" >
+    <form>
+      <h2>Register</h2>
+      <input type="text" placeholder="Username">
+      <input type="email" placeholder="Email">
+      <input type="password" placeholder="Password">
+      <button type="button">Register</button>
+    </form>
+  </div>
+
+  <!-- Overlay -->
+  <div class="overlay-container">
+    <div class="overlay">
+      <div class="overlay-panel overlay-right">
+        <h2>Create An Account?</h2>
+        <button class="ghost" id="registerBtn">Register</button>
+      </div>
+      <div class="overlay-panel overlay-left">
+        <h2>Welcome Back!</h2>
+        <button class="ghost" id="signInBtn">Sign In</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
